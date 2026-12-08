@@ -55,6 +55,7 @@ Eventually, a DeFi Safety DAO would seek to solve key issues by:
 - [CER Security Score](https://cer.live/defi) - A 1-10 score on protocols based on audits, bug bounties, and liquidity.
 - [CoinGecko Trust Score](https://www.coingecko.com/en/methodology) - A 1-10 score on centralized exchanges as well as a Green/Yellow/Red rating of the liquidity of certain trading pairs.
 - [Nexus Mutual Community-Driven Risk Assessments](https://github.com/NexusRiskHub/risk-assessments) - A low-critical risk rating of Nexus Mutual supported protocols. 
+- [Foreshock](https://foreshock.tech/categories) - A 0-100 risk score for 200+ DeFi protocols across nine categories (audits, admin control, governance, dependencies, incident history), dated and sourced, ranked by category. Paid only by readers.
 - [Risk Ratings on Yearn Strategies](https://twitter.com/storming0x/status/1436851271755919360?s=21)
 
 ## Hack Incident Reporting
